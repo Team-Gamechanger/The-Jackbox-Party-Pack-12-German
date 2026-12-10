@@ -173,7 +173,10 @@
       "CREDITS_LYRICS_47": "Falls jetzt jemand von euch gern mein Erbe wär’:",
       "CREDITS_LYRICS_48": "Kommt doch zum Spielen ins Freundreich her!",
       "CREDITS_LYRICS_49": "Denkt wie die Freunde, und im besten Fall",
-      "CREDITS_LYRICS_50": "Wird einer hier zum MegaPal!"
+      "CREDITS_LYRICS_50": "Wird einer hier zum MegaPal!",
+      "TD_LIKED_WORDS_ALLOWED": "Du kannst fünf Wörter liken.",
+      "TD_WORD_UNLIKED": "Du hast einen Like zurückgenommen.",
+      "TD_LIKED_WORDS_LEFT": "Du kannst noch {{LIKE_NUMBER}} Wörter liken."
     },
     "fr": {
       "INTERNET_CONNECTED": "On vient de trouver Internet.",

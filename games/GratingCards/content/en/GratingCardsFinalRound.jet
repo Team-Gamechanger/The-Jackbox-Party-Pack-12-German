@@ -160,21 +160,6 @@
   {
    "decoys": [
     {
-     "punchlineDecoy": "Butter zum Verwechseln ähnlich!",
-     "setupDecoy": "das keine Butter ist"
-    },
-    {
-     "punchlineDecoy": "echt verrückt!",
-     "setupDecoy": "ich in diesem Gegenstand eingeschlossen bin"
-    }
-   ],
-   "id": "119525",
-   "prompt": "Wow, kaum zu glauben, dass {{BLANK}}!",
-   "punchline": "Das ist"
-  },
-  {
-   "decoys": [
-    {
      "punchlineDecoy": "Werde von reichen Eltern geboren.",
      "setupDecoy": "deinem Leben"
     },

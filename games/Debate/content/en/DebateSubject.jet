@@ -133,7 +133,7 @@
    "flaws": [
     "Zählen Fotos von Vögeln auch?",
     "Ich bekomme eine Helmfrisur",
-    "Ich weiß nicht, was „schick“ bedeutet"
+    "Hüte können gar nicht stilvoll sein"
    ],
    "id": "117027",
    "subject": "Es sollte einen schicken Hut geben, der leise „Vogel“ flüstert, sobald man einen Vogel sieht"
@@ -2194,7 +2194,7 @@
    ],
    "fillers": [],
    "flaws": [
-    "Erhöhtes Risiko für ein weiteres [i]Hamilton[/i]",
+    "Das wird doch wieder eine Samstagabendshow",
     "Man muss trotzdem altmodische Kleidung tragen",
     "Und wenn man verliert, na und?"
    ],
@@ -2339,8 +2339,8 @@
   },
   {
    "buffs": [
-    "So schwer zu öffnen",
-    "Wächst auf Bäumen und fällt einem auf den Kopf",
+    "Schwer zu schneiden",
+    "Überall Stacheln",
     "Schmeckt oft sauer"
    ],
    "fillers": [],
@@ -2646,9 +2646,9 @@
   },
   {
    "buffs": [
-    "Kann man die Schreibweise ändern?",
+    "Nicht mal unter Vollnarkose!",
     "Ich fürchte ALLE Zahnärzte",
-    "Die Person weiß, was sie tut"
+    "Der Name ist schon die erste Warnung"
    ],
    "fillers": [],
    "flaws": [
@@ -3174,18 +3174,18 @@
   },
   {
    "buffs": [
-    "„Zieh deine Langies an! Es ist kalt!“",
-    "Oberteile, Unterwäsche... wir sind schon halb fertig!",
-    "Was soll überhaupt eine „Hose“ sein?!?"
+    "Schuhe haben Sohlen!",
+    "Endlich verständliche Kleidungsnamen",
+    "Das sieht man doch schon beim Stricken"
    ],
    "fillers": [],
    "flaws": [
-    "Kurze Hosen gibt es schon... wie nennen wir Röcke?!?",
-    "Aber Socke ist das perfekte Wort!",
-    "Können wir nicht einfach nackt sein?!"
+    "Was wird dann aus dem Handschuhfach?",
+    "Mit Zehensocken wird es kompliziert",
+    "Das klingt nach verschwitzten Händen"
    ],
    "id": "119431",
-   "subject": "Alle Kleidungsstücke sollten nach dem Muster „Shorts“ benannt werden"
+   "subject": "Handschuhe sind eigentlich Handsocken und sollten auch so heißen"
   },
   {
    "buffs": [
@@ -4469,15 +4469,15 @@
   },
   {
    "buffs": [
-    "Man muss keinen alten toten Mann ansehen",
-    "Ich will auf einem Geldschein sein!",
-    "Rückt die Bevölkerung ins Rampenlicht"
+    "Endlich Gesichter statt Fenster!",
+    "Ich will auf einen Fünfziger!",
+    "Jeder könnte mal wichtig aussehen"
    ],
    "fillers": [],
    "flaws": [
-    "Das sind bedeutende historische Persönlichkeiten!",
-    "Die Geschwister Scholl wurden schon genug übergangen",
-    "Der Fremde könnte ein Weirdo sein"
+    "Auf Euro gehören Brücken, keine Selfies!",
+    "Dann erkenne ich die Scheine nicht mehr",
+    "Was, wenn ausgerechnet mein Ex drauf ist?"
    ],
    "id": "119986",
    "subject": "Auf Geldscheinen sollten zufällig ausgewählte Menschen abgebildet sein"
@@ -5530,7 +5530,7 @@
    "buffs": [
     "Du bist ein Star",
     "Mindestens",
-    "Auf der anderen Seite wirkt das Gras immer glamouröser"
+    "Bei anderen erkennen wir das leichter als bei uns selbst"
    ],
    "fillers": [],
    "flaws": [
@@ -5678,6 +5678,1247 @@
    ],
    "id": "120339",
    "subject": "In jedem Büro sollte es einen „Der Boden ist Lava“-Tag geben"
+  },
+  {
+   "buffs": [
+    "Glatteis!",
+    "Die würden doch steif frieren",
+    "Die kommen nicht durch Tiefschnee"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Aber die Wölfe!",
+    "Lebende frieren noch mehr",
+    "Weniger Fluchtmöglichkeiten"
+   ],
+   "id": "122769",
+   "subject": "In kalten Gegenden wären Zombies kein Problem"
+  },
+  {
+   "buffs": [
+    "Kundschaft für die Nachtschicht",
+    "Die brauchen schicke Klamotten!",
+    "Wie jede angesagte Subkultur"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Unsterbliche horten ewig ihr Vermögen",
+    "Die ruinieren die Gastronomie!",
+    "Influencer ohne Fotos? Viel Glück!"
+   ],
+   "id": "122771",
+   "subject": "Vampire würden die Wirtschaft ankurbeln"
+  },
+  {
+   "buffs": [
+    "Spart Haarfarbe",
+    "Blitzschnell verkleidet!",
+    "Neuer Look auf Knopfdruck"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wohin mit dem Ding?",
+    "Meine Haare passen da nicht drunter",
+    "Die verheddert sich doch nur"
+   ],
+   "id": "122772",
+   "subject": "Mindestens eine Perücke zu besitzen würde jedem guttun"
+  },
+  {
+   "buffs": [
+    "Eine eindeutige Bedeutung reicht",
+    "Das Obst hat längst verloren",
+    "Sonst wird jeder Obstsalat zweideutig"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ich will über Pfirsiche reden!",
+    "Und was wird dann aus 🍆?",
+    "Lasst mir meine harmlosen Obstnachrichten"
+   ],
+   "id": "122773",
+   "subject": "🍑 sollte offiziell als Po zählen, nicht mehr als Obst",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Ich brauche einen Spareribs-Song",
+    "Vorfreude ist die beste Vorspeise",
+    "Endlich wieder aufs Essen freuen wie als Kind"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wie klingt Backfisch?",
+    "Das werden ganz schön viele Melodien",
+    "Vor meinem Büro spielen dann alle gleichzeitig"
+   ],
+   "id": "122775",
+   "subject": "Foodtrucks sollten je nach Essen eine eigene Erkennungsmelodie spielen"
+  },
+  {
+   "buffs": [
+    "Endlich trotz Schnarchen schlafen",
+    "Bitte auch meine Geruchsempfindlichkeit!",
+    "Hypnose wäre auch okay"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dafür lege ich mich nicht unters Messer",
+    "Meine Macken machen mich aus",
+    "Das zahlt doch keine Krankenkasse"
+   ],
+   "id": "122776",
+   "subject": "Man sollte sich seine nervigen Empfindlichkeiten wegoperieren lassen können"
+  },
+  {
+   "buffs": [
+    "Aber ich BIN einfach die Cobra!",
+    "Niemand kennt mich besser als ich",
+    "Irgendwer muss den Fehler meiner Eltern korrigieren"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Spitznamen muss man sich verdienen!",
+    "Nur Cowboys dürfen sagen: Man nennt mich ...",
+    "Da spricht doch nur das Ego"
+   ],
+   "id": "122777",
+   "subject": "Sich selbst einen Spitznamen zu geben ist NICHT peinlich"
+  },
+  {
+   "buffs": [
+    "Und was ist mit Eintopf?!",
+    "Suppe kann man nicht grillen",
+    "Sonst ist es nichts Besonderes mehr"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Der Suppentopf kann auch anderes",
+    "Dann muss ich schon fürs nächste Jahr Gemüse pflanzen",
+    "Was, wenn der April kalt wird?"
+   ],
+   "id": "122778",
+   "subject": "Im März ist Schluss mit der Suppensaison"
+  },
+  {
+   "buffs": [
+    "Der fühlt sich doch einsam",
+    "Mehrere sind viel unheimlicher",
+    "Oder eben gar keine Gartenzwerge"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Mein Garten ist eine Einzimmerwohnung",
+    "Bist du vom Gartenverein?",
+    "Aber der bringt Glück!"
+   ],
+   "id": "122779",
+   "subject": "Ein Gartenzwerg sollte niemals allein im Garten stehen"
+  },
+  {
+   "buffs": [
+    "Sonst ist es bloß Klatsch",
+    "Der Name ist ein Versprechen",
+    "Entkoffeiniert lasse ich noch gelten"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Es geht ums Reden, nicht ums Trinken",
+    "Und was ist mit Teetrinkern?",
+    "Dann müsste es beim Stammtisch auch einen Baumstamm geben"
+   ],
+   "id": "122780",
+   "subject": "Wer zum Kaffeeklatsch einlädt, muss auch Kaffee servieren"
+  },
+  {
+   "buffs": [
+    "Einmal durch die Brille eines anderen schauen",
+    "Ich lerne über Bilder",
+    "Endlich ein sinnvoller Einsatz für VR!"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Von Mitgefühl sollte mir nicht schlecht werden",
+    "Und was ist mit Ausdruckstanz?",
+    "Oder man hört einfach mal zu"
+   ],
+   "id": "122781",
+   "subject": "Mit Virtual Reality lernt man am besten, sich in andere hineinzuversetzen"
+  },
+  {
+   "buffs": [
+    "Aber verratet das Schlupfloch nur in einem Buch",
+    "Wir müssen die Verlage retten",
+    "Meinen Roman zu kaufen ist quasi eine Spende"
+   ],
+   "countrySpecific": true,
+   "fillers": [],
+   "flaws": [
+    "Auch Bücher über Drachen?",
+    "Ich weiß gar nicht, wie Absetzen geht",
+    "Geht das etwa nicht?"
+   ],
+   "id": "122782",
+   "subject": "Bücher sollte man von der Steuer absetzen können"
+  },
+  {
+   "buffs": [
+    "Haferkleie braucht dringend ein besseres Image",
+    "Oder beim Salat im Drive-in",
+    "Marshmallows sind Belohnung genug"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Lasst Kindern ihren Spaß",
+    "Heute ist eh nur ein QR-Code drin",
+    "Für ein Spielzeugauto esse ich keine Rosinen"
+   ],
+   "id": "122783",
+   "subject": "Nur gesundes Frühstücksmüsli sollte Spielzeug als Beilage enthalten"
+  },
+  {
+   "buffs": [
+    "Einfach regelmäßig kleine Beträge gewinnen",
+    "Dann braucht man keinen Laden",
+    "Der menschliche Geist ist unheimlich"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ich würde die Aufmerksamkeit genießen",
+    "Wovor sollte ein Hellseher Angst haben?",
+    "Das würde doch auffallen"
+   ],
+   "id": "122784",
+   "subject": "Echte Hellseher würden ihre Kräfte geheim halten"
+  },
+  {
+   "buffs": [
+    "Das ist bloß manipulierte Wahrscheinlichkeit",
+    "Manche Dinge ziehen es an. Ich nicht",
+    "Wie erklärt man das Leben sonst?"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Gib nicht dem Universum die Schuld",
+    "Wer hat dann das ganze Glück?",
+    "Schon wieder Hetze gegen schwarze Katzen"
+   ],
+   "id": "122785",
+   "subject": "Glück gibt es wirklich. Ich habe nur keins"
+  },
+  {
+   "buffs": [
+    "Endlich steht was auf dem Spiel",
+    "Dann muss man WIRKLICH ausbrechen",
+    "In einem falschen Tresor könnte ich wohnen"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Die Angestellten bedanken sich",
+    "Bis wann denn?",
+    "Für immer Teambuilding"
+   ],
+   "id": "122791",
+   "subject": "Wer einen Escape Room nicht schafft, muss drinbleiben"
+  },
+  {
+   "buffs": [
+    "Endlich fürs Grübeln bezahlt werden",
+    "Jemand muss den Sinn von Montag erforschen",
+    "Lieber nachdenken als vorschnell handeln"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ich grüble umsonst",
+    "Welche Ausbildung braucht man dafür?",
+    "Brauche ich einen Bart?"
+   ],
+   "id": "122792",
+   "subject": "Philosoph sollte wieder ein gut bezahlter Beruf sein"
+  },
+  {
+   "buffs": [
+    "Irgendwas sollten Dragqueens doch regieren",
+    "Vor dem Thron würde ich mich verbeugen",
+    "Ein Eroberungsfeldzug in High Heels!"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Lieber eine Drag-Demokratie!",
+    "Kein Gezanke um den Thron!",
+    "Verdienen, nicht erben!"
+   ],
+   "id": "122793",
+   "subject": "Wir brauchen eine Monarchie aus Dragqueens",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Die haben einen Seelensensor",
+    "Oder du bist ein Vampir",
+    "Ein gutes Zeichen ist es jedenfalls nicht"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Vielleicht ist der Sensor kaputt",
+    "Ich trete eben leise auf!",
+    "Ich bin aus ganz anderen Gründen böse"
+   ],
+   "id": "122794",
+   "subject": "Wenn automatische Türen nicht für dich aufgehen, bist du böse"
+  },
+  {
+   "buffs": [
+    "Besonders Wesen aus anderen Dimensionen",
+    "Da ist noch längst nicht alles erforscht",
+    "Ich würde Menschen auch meiden"
+   ],
+   "fillers": [],
+   "flaws": [
+    "SO groß sind die Wälder nicht",
+    "Wir haben inzwischen Drohnen!",
+    "Nicht schon wieder der Mottenmann!"
+   ],
+   "id": "122795",
+   "subject": "Im Wald leben Wesen, die noch nie jemand gesehen hat"
+  },
+  {
+   "buffs": [
+    "Frag mal in einer Arztpraxis",
+    "Die machen lustige Geräusche",
+    "Ich vermisse es, nicht erreichbar zu sein"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Als Türstopper?",
+    "Du bist einfach nostalgisch",
+    "Ein Was-Gerät?"
+   ],
+   "id": "122796",
+   "subject": "Faxgeräte MÜSSEN heutzutage noch irgendeinen Nutzen haben"
+  },
+  {
+   "buffs": [
+    "Der Umsatz ist ... DUMM-DUMM-DUUUMM ... gesunken!",
+    "Nie wieder peinliche Stille",
+    "Nur dezente Hintergrundmusik"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Noch mehr Lärm",
+    "Stellen wir dafür einen Pianisten ein?",
+    "Ich will keinen Ohrwurm vom Meeting um zwei"
+   ],
+   "id": "122804",
+   "subject": "Zoom-Meetings sollten einen Soundtrack haben"
+  },
+  {
+   "buffs": [
+    "Mit dem Ersatzreifen wird's eine Schaukel",
+    "Und Klebeband",
+    "Kann man für alles brauchen"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Äh, gruselig",
+    "Der feine Herr kann sich Seile leisten!",
+    "Wofür denn?"
+   ],
+   "id": "122805",
+   "subject": "Jeder sollte ein Seil im Kofferraum haben"
+  },
+  {
+   "buffs": [
+    "Mehr Nachspeisen!",
+    "Nur eine kleine Zugabe",
+    "Stellt euch die Dessertabteilung am Frühstücksbuffet vor"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Frühstück ist doch eh schon Kuchen",
+    "Wer frühstückt denn noch?",
+    "Hebt euch das für abends auf"
+   ],
+   "id": "122806",
+   "subject": "Zum Frühstück sollte es einen Nachtisch geben"
+  },
+  {
+   "buffs": [
+    "Klingt nach einem harmlosen Verbrechen",
+    "Besser als das Wort \"Prank\"",
+    "Schon das Aussprechen macht Spaß"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wir sind nicht im Märchenbuch",
+    "Das klingt nach Ärger mit Wilhelm Busch",
+    "Damit wird doch nur jeder Unsinn verharmlost"
+   ],
+   "id": "122807",
+   "subject": "Das Wort \"Schabernack\" sollte wieder öfter benutzt werden",
+   "x": false
+  },
+  {
+   "buffs": [
+    "Nervenkitzel in aller Stille",
+    "Ein Motto-Tag!",
+    "Eine lustige Herausforderung"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Das wäre unheimlich",
+    "Stell dir eine Achterbahn voller versteinerter Gesichter vor",
+    "Schreien ist Freude!"
+   ],
+   "id": "122808",
+   "subject": "Auf dem Jahrmarkt sollte es Tage mit Schreiverbot geben"
+  },
+  {
+   "buffs": [
+    "Gute Fingerübung",
+    "Entspannung nach einem stressigen Dienst",
+    "Es gibt viele schöne Hobbys mit Nadeln"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wolle ist dicker als Nähgarn",
+    "Mein Leben in den Händen eines Hobbybastlers?",
+    "Den Wollladen zahlt die Krankenkasse nicht"
+   ],
+   "id": "122812",
+   "subject": "Alle Chirurgen sollten stricken"
+  },
+  {
+   "buffs": [
+    "Wird doch sowieso verschrottet",
+    "Dafür sind Böller da",
+    "Zerstörung macht glücklich!"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Warum sollte man das wollen?",
+    "Lust auf Tetanus?",
+    "Schrottplätze haben Zäune"
+   ],
+   "id": "122813",
+   "subject": "Auf dem Schrottplatz darf man alles kaputtmachen"
+  },
+  {
+   "buffs": [
+    "Ob es nun dabeisteht oder nicht",
+    "Meine Fäustlinge bringen verdächtig viel Glück",
+    "Mindestens 10 %!"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wie viele Hexen gibt es denn?",
+    "Was ist mit anderen Segnungen?",
+    "Das kann doch keiner überprüfen"
+   ],
+   "id": "122814",
+   "subject": "Mindestens 10 % aller Etsy-Produkte wurden von Hexen gesegnet",
+   "x": true
+  },
+  {
+   "buffs": [
+    "ALLES ist inzwischen zweideutig",
+    "Wir einigen uns auf zwölf und fertig",
+    "Ich brauche einen Dolmetscher fürs Vorspiel"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Keine Sprachpolizei im Bett",
+    "Was wäre das Leben ohne Matratzensport?",
+    "Menschen sind eben kreativ!"
+   ],
+   "id": "122815",
+   "subject": "Es gibt ZU VIELE Umschreibungen für Sex",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Man lernt sogar noch was",
+    "Der Typ ist witzig",
+    "Den will ich bei meinem Junggesellenabschied dabei haben"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ein schlechter Einfluss",
+    "Zu viel Dreck",
+    "Ein bisschen aufgedreht"
+   ],
+   "id": "122816",
+   "subject": "Mit dem Krümelmonster würde ich gern abhängen"
+  },
+  {
+   "buffs": [
+    "Nur winzige Verschiebungen",
+    "Die haben vergessen, unser Gedächtnis zu löschen",
+    "Wo soll mein Shirt sonst sein?"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Vielleicht bist du einfach vergesslich",
+    "Und dabei entstehen keine schwarzen Löcher?",
+    "Viel Erfolg mit der Ausrede"
+   ],
+   "id": "122817",
+   "subject": "Manchmal verschwinden Dinge durch Dimensionsverschiebungen"
+  },
+  {
+   "buffs": [
+    "Nicht nur nach dem Spruch kaufen",
+    "Die schützen einen!",
+    "Die Tasche wird viel zu wenig genutzt"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ist doch bloß noch mehr Stoff",
+    "Nichts mit Schleifchen kann wichtig sein",
+    "Ich trage sie nur, damit jemand den Koch küsst"
+   ],
+   "id": "122818",
+   "subject": "Schürzen sind wichtig und KEINE Scherzartikel!"
+  },
+  {
+   "buffs": [
+    "Manchen Machthabern täte eine Odyssee gut",
+    "Dionysos fällt bestimmt was Lustiges ein",
+    "Ein kleiner Fluch würde schon reichen"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dafür haben wir Gesetze!",
+    "Was heißt hier Hochmut?",
+    "Dann gibt's wieder Erdbeben und Gewitter"
+   ],
+   "id": "122819",
+   "subject": "Die Götter sollten endlich wieder Hochmut bestrafen",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Die wollen nicht in unser Drama reingezogen werden",
+    "Die tun nur so, als hören sie uns nicht",
+    "Im riesigen All ist das leicht"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Warum fliegen sie uns dann dauernd vor der Nase rum?",
+    "Warum? Wir sind doch cool!",
+    "Ignorieren löst keine Probleme"
+   ],
+   "id": "122820",
+   "subject": "Außerirdische versuchen, die Erde zu ignorieren"
+  },
+  {
+   "buffs": [
+    "Den Riesenkalmar gibt's ja auch",
+    "IRGENDWAS habe ich gesehen",
+    "Mindestens 2 %"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Arbeitest du für einen Mystery-Sender?",
+    "Aber nicht die interessanten",
+    "WO SIND SIE DANN?!"
+   ],
+   "id": "122821",
+   "subject": "Etwa 2 % aller angeblichen Fabelwesen gibt es wirklich"
+  },
+  {
+   "buffs": [
+    "Ich wüsste gern, wo die Mitte liegt",
+    "Endlich ein erreichbares Ziel",
+    "Auch Durchschnitt verdient Anerkennung"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dann wäre derjenige ja außergewöhnlich!",
+    "Die langweiligste Preisverleihung aller Zeiten",
+    "Dann lieber spektakulär scheitern"
+   ],
+   "id": "122822",
+   "subject": "Unsere Stadt sollte ihren durchschnittlichsten Bürger auszeichnen"
+  },
+  {
+   "buffs": [
+    "Die gibt's seit Jahrzehnten",
+    "Die sind riesig!",
+    "Wer setzt sich hin, ohne hinzuschauen?"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Vielleicht ist das einfach ein komisches Sitzkissen",
+    "Damit rechnet doch heute keiner mehr",
+    "Ich setze mich unter Zeitdruck!"
+   ],
+   "id": "122823",
+   "subject": "Nur ein Vollidiot fällt auf ein Furzkissen rein"
+  },
+  {
+   "buffs": [
+    "Die kündigen sich lange genug an",
+    "Die laufen uns wenigstens nicht weg",
+    "Einfach abkühlen"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Ich lege mich nicht mit der Natur an",
+    "Wir haben größere Probleme",
+    "Erst mal Tornados!"
+   ],
+   "id": "122824",
+   "subject": "Wenn wir uns richtig reinhängen, könnten wir Vulkane stoppen"
+  },
+  {
+   "buffs": [
+    "Stell dir eins unter deinem Bett vor",
+    "Zähne, Krallen, Schuppen und so",
+    "Das gehört in Jurassic Park"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dann wären alle Reptilien Monster",
+    "Monster müssen übernatürlich sein",
+    "Zu klein"
+   ],
+   "id": "122825",
+   "subject": "Krokodile sind streng genommen Monster"
+  },
+  {
+   "buffs": [
+    "Mir fallen acht Verwendungszwecke ein",
+    "Der perfekte Gesprächsstarter",
+    "Aber nur handgefertigt"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Zu groß für meine Einzimmerwohnung",
+    "Willst du Donkey Kong anlocken?",
+    "Wir leben nicht mehr im Fasszeitalter"
+   ],
+   "id": "122826",
+   "subject": "Jeder Haushalt könnte ein Fass gebrauchen"
+  },
+  {
+   "buffs": [
+    "Entspann dich mal, Mais",
+    "Der steckt wirklich überall drin",
+    "Und dann auch noch als Labyrinth?!"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Eine zuverlässige Nutzpflanze ist doch gut",
+    "Dafür kann der Mais nichts",
+    "Der Mais hat eben Geschäftssinn"
+   ],
+   "id": "122827",
+   "subject": "Mais mischt sich in zu viele Dinge ein"
+  },
+  {
+   "buffs": [
+    "Der Alltag verdient einen großen Abgang",
+    "Lieber weich fallen als hart landen",
+    "Endlich ein Möbelstück für meine Gefühle"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dafür habe ich schon ein Bett",
+    "So viel Platz habe ich nicht",
+    "Dann komme ich ja gar nicht mehr hoch"
+   ],
+   "id": "122828",
+   "subject": "Jede Wohnung braucht eine Couch nur für dramatische Zusammenbrüche",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Und SpongeBob",
+    "Verbindet Dichtung und Kunst",
+    "Unterhaltung fürs Volk"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Zu kurz",
+    "Er hätte sie aufgeführt sehen wollen",
+    "Viel zu unkreativ!"
+   ],
+   "id": "122829",
+   "subject": "Shakespeare hätte Memes geliebt"
+  },
+  {
+   "buffs": [
+    "Die Täter sind ja weg",
+    "Solange keine Flecken bleiben",
+    "Drückt die Miete"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Dann stehen dauernd True-Crime-Fans vor der Tür",
+    "Viel Spaß mit dem Spuk!",
+    "Schlechte Schwingungen"
+   ],
+   "id": "122830",
+   "subject": "Ich würde in ein Haus ziehen, in dem ein Verbrechen passiert ist",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Piercings können allerdings schön sein",
+    "Zu viele seltsame Windungen",
+    "Die sehen aus wie zerknüllte Tortellini"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Und was ist das hier? Mein wunderschönes Ohr!",
+    "Schönheit hat viele Formen",
+    "Aber jedes ist einzigartig"
+   ],
+   "id": "122831",
+   "subject": "Schöne Ohren gibt es nicht"
+  },
+  {
+   "buffs": [
+    "Und schaurig gut",
+    "Deshalb kommt sie nur nachts raus",
+    "Wie ein charmanter Vampir"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Disco ist immer noch beliebt",
+    "Das ist aus den 70ern. Lass los",
+    "Wir können ihr den Rest geben"
+   ],
+   "id": "122832",
+   "subject": "Disco ist nicht tot, sondern untot"
+  },
+  {
+   "buffs": [
+    "Dann würde ich mich besser fühlen",
+    "Einfach unter die Sitze",
+    "Ein Placebo-Fallschirm würde mir reichen"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Wir kriegen schon Rettungswesten",
+    "Ich kann keinen Fallschirm bedienen",
+    "Fliegen ist sicher"
+   ],
+   "id": "122833",
+   "subject": "Fluggesellschaften sollten uns Fallschirme geben"
+  },
+  {
+   "buffs": [
+    "Müllwerfen sollte man nicht feiern",
+    "Wer wirft, muss jedes Stück wieder aufsammeln",
+    "Mit Glitzer wird's noch schlimmer"
+   ],
+   "fillers": [],
+   "flaws": [
+    "Du bist die Spaßbremse in Person",
+    "Überraschung! Noch mehr Konfetti!",
+    "Was soll ich denn sonst vor Freude werfen?!"
+   ],
+   "id": "122834",
+   "subject": "Konfetti macht mehr Ärger als Freude"
+  },
+  {
+   "buffs": [
+    "Mit einem Brückentroll als Quizmaster",
+    "Endlich mal Fragen beantworten müssen",
+    "Die Fragen kommen aus dem Kneipenquiz"
+   ],
+   "countrySpecific": true,
+   "fillers": [],
+   "flaws": [
+    "Wie viele Rätsel?",
+    "Das Amt sollte nicht nur Nerds offenstehen",
+    "DAS soll der beste Eignungstest sein?!"
+   ],
+   "id": "122835",
+   "subject": "Wer Kanzler werden will, sollte erst Rätsel lösen müssen"
+  },
+  {
+   "buffs": [
+    "Eine kleine Belohnung",
+    "Zu viel davon wäre schrecklich",
+    "Das macht es besonders"
+   ],
+   "fillers": [
+    "Küssen",
+    "Schnecken auf dem Teller",
+    "Gutes Fernsehprogramm"
+   ],
+   "flaws": [
+    "Nein, es ist gut, weil es gut ist",
+    "Das erzählen die Reichen, damit sie alles horten können",
+    "Ich persönlich kriege nie genug"
+   ],
+   "id": "122836",
+   "subject": "{{BLANK}} ist gerade deshalb so gut, weil es das so selten gibt"
+  },
+  {
+   "buffs": [
+    "Das ist eine Marotte",
+    "Dafür findest du keinen Verein",
+    "Du bist einfach besessen"
+   ],
+   "fillers": [
+    "Mein Kleingewerbe",
+    "Leute beobachten",
+    "Durch die Gegend hüpfen"
+   ],
+   "flaws": [
+    "Ein Beruf ist es jedenfalls nicht",
+    "Alles kann ein Hobby sein",
+    "Nur weil DU es falsch machst"
+   ],
+   "id": "122837",
+   "subject": "{{BLANK}} ist KEIN Hobby"
+  },
+  {
+   "buffs": [
+    "Das würde Touristen anlocken",
+    "Schonungslos ehrlich",
+    "Ich sehe das Ortsschild vor mir"
+   ],
+   "fillers": [
+    "\"Hier wohnt jemand Cooles\"",
+    "\"Wir machen die Provinz zur Provokation\"",
+    "\"Arbeit ist unser schönstes Hobby\""
+   ],
+   "flaws": [
+    "Zu hintersinnig",
+    "Das geht kürzer",
+    "Damit hebt sich die Stadt nicht ab"
+   ],
+   "id": "122838",
+   "subject": "{{BLANK}} sollte der Werbeslogan meiner Stadt sein"
+  },
+  {
+   "buffs": [
+    "Das ist romantisch",
+    "Da schafft man Erinnerungen",
+    "Da gehe ich immer hin"
+   ],
+   "fillers": [
+    "am Hals",
+    "auf dem Friedhof",
+    "unter einem Zeppelin"
+   ],
+   "flaws": [
+    "Dafür bin ich zu alt",
+    "Nicht ungestört genug",
+    "Ich mag kein öffentliches Rumgeknutsche"
+   ],
+   "id": "122839",
+   "subject": "Der beste Ort zum Knutschen: {{BLANK}}",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Dadurch wird's nur schlimmer",
+    "Bringt es hinter euch",
+    "Werdet keine Profi-Aufschieber"
+   ],
+   "fillers": [
+    "den Zahnarzttermin",
+    "schlechte Nachrichten",
+    "das Beintraining"
+   ],
+   "flaws": [
+    "Man sollte nichts überstürzen",
+    "Erst mal braucht man einen Plan",
+    "Na gut, Herr Tatendrang!"
+   ],
+   "id": "122840",
+   "subject": "{{BLANK}} aufzuschieben ist keine gute Idee"
+  },
+  {
+   "buffs": [
+    "Genau das würde ich mit einer Zeitmaschine machen",
+    "Anders kann man das nicht erklären",
+    "Von allein passiert so was nicht"
+   ],
+   "fillers": [
+    "Der Schiefe Turm von Pisa",
+    "Norwegen",
+    "Spezi"
+   ],
+   "flaws": [
+    "Nein, historisch war das zwangsläufig",
+    "Da hatte kein Mensch seine Finger im Spiel",
+    "Das war unvermeidbar"
+   ],
+   "id": "122842",
+   "subject": "{{BLANK}} ist vermutlich durch herumspielende Zeitreisende entstanden"
+  },
+  {
+   "buffs": [
+    "Das würde ich nicht aushalten",
+    "Mehr als zu viel",
+    "50 wären schon Folter"
+   ],
+   "fillers": [
+    "Papierschnitte",
+    "wütende Gänse",
+    "Freunde"
+   ],
+   "flaws": [
+    "Folter ist ein starkes Wort",
+    "Mehr wäre noch schlimmer",
+    "So viele hätte ich gern!"
+   ],
+   "id": "122843",
+   "subject": "100 {{BLANK}} zu haben wäre die schlimmste Folter",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Diesen Erwartungen konnte nichts gerecht werden",
+    "Da hätte es gar keinen Hype geben dürfen",
+    "Alles nur Marketing"
+   ],
+   "fillers": [
+    "Mein erster Bubble Tea",
+    "Demokratie",
+    "Das neueste Technikspielzeug"
+   ],
+   "flaws": [
+    "Nein, genau richtig gehypt",
+    "Ich mag Vorfreude",
+    "Mich hat der Hype nicht erwischt"
+   ],
+   "id": "122845",
+   "subject": "{{BLANK}} wurde viel zu sehr gehypt"
+  },
+  {
+   "buffs": [
+    "Darauf können wir uns alle einigen",
+    "Ab auf die Briefmarken damit!",
+    "Das gehört unter Denkmalschutz"
+   ],
+   "fillers": [
+    "Loriot",
+    "Meine Mutter",
+    "Die Sendung mit der Maus"
+   ],
+   "flaws": [
+    "Das ist doch nicht typisch deutsch",
+    "Das soll die ganze Welt genießen dürfen",
+    "Können wir nicht einfach Fan sein?"
+   ],
+   "id": "122846",
+   "subject": "{{BLANK}} sollte zum deutschen Kulturgut erklärt werden"
+  },
+  {
+   "buffs": [
+    "Das zu planen ist schon seltsam",
+    "Das ist romantischer",
+    "Ein bisschen Leichtigkeit muss sein"
+   ],
+   "fillers": [
+    "Heiratsanträgen",
+    "Picknicks",
+    "High-Fives"
+   ],
+   "flaws": [
+    "Man will doch alles Nötige dabeihaben",
+    "Dem Schicksal traue ich nicht",
+    "Planen ist nie verkehrt"
+   ],
+   "id": "122850",
+   "subject": "Bei {{BLANK}} ist Spontaneität Pflicht"
+  },
+  {
+   "buffs": [
+    "Das gehört zum Leben dazu",
+    "Es gibt Leute, die das nicht können?",
+    "Ich habe drei davon zu Hause"
+   ],
+   "fillers": [
+    "einem Wagenheber",
+    "einem Dietrich",
+    "einer Heißluftfritteuse"
+   ],
+   "flaws": [
+    "Lasst das die Profis machen",
+    "Wo soll man das lernen?",
+    "Zu teuer"
+   ],
+   "id": "122851",
+   "subject": "Jeder sollte mit {{BLANK}} umgehen können"
+  },
+  {
+   "buffs": [
+    "Sonst kann man sich das nicht anhören",
+    "So hebt man sich ab",
+    "Bitte wenigstens einmal darüber nachdenken"
+   ],
+   "fillers": [
+    "eine Prüfung bestehen",
+    "jemanden für die Recherche einstellen",
+    "Schneiden lernen"
+   ],
+   "flaws": [
+    "Keine unnötigen Einstiegshürden!",
+    "Was ist ein Podcast?",
+    "Ich mag's lieber spontan"
+   ],
+   "id": "122852",
+   "subject": "Wer einen Podcast starten will, muss zuerst {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Allein für das Gefühl",
+    "Ich darf sonst nie etwas treten",
+    "Meine Beine sind mein stärkstes Körperteil!"
+   ],
+   "fillers": [
+    "gegen eine Piñata",
+    "in Wackelpudding",
+    "auf die Spaßbremse"
+   ],
+   "flaws": [
+    "Du brichst dir einen Zeh",
+    "Nicht seelisch",
+    "Mit welchem Schuh?"
+   ],
+   "id": "122853",
+   "subject": "Es würde guttun, {{BLANK}} zu treten",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Nur so kann ich mal gewinnen",
+    "Das würde ich mir ansehen",
+    "Stell dir den Preis vor!"
+   ],
+   "countrySpecific": true,
+   "fillers": [
+    "Brezelwerfen",
+    "Kalauerklopfen",
+    "Rückwärtseinparken"
+   ],
+   "flaws": [
+    "Das Programm ist schon voll",
+    "Passt nicht wirklich zum Volksfest",
+    "Zu viele Teilnehmer"
+   ],
+   "id": "122854",
+   "subject": "Auf Volksfesten sollte es Wettbewerbe im {{BLANK}} geben"
+  },
+  {
+   "buffs": [
+    "Als es neu war, war es am besten",
+    "Ich vermisse diese Einfachheit",
+    "Das wäre meine Zeit gewesen"
+   ],
+   "fillers": [
+    "Telefone an der Wand",
+    "die Farben",
+    "Akte X"
+   ],
+   "flaws": [
+    "Muss man wohl erlebt haben",
+    "Das gibt's doch noch!",
+    "Das BESTE?!"
+   ],
+   "id": "122855",
+   "subject": "Das Beste an den 90ern: {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Daran ist meine letzte Freundschaft zerbrochen",
+    "Das wird immer schlimmer",
+    "Besonders auf Datingseiten"
+   ],
+   "fillers": [
+    "schlechte Manieren",
+    "Hunden nicht in die Augen schauen",
+    "ein seltsamer Hut"
+   ],
+   "flaws": [
+    "Das ist doch nur eine kleine Macke",
+    "Das bin ja ich",
+    "Eher eine orange Flagge"
+   ],
+   "id": "122856",
+   "subject": "Ein oft übersehenes Warnsignal: {{BLANK}}",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Das lenkt ab",
+    "Man vergisst, warum man sauer war",
+    "Probier's aus!"
+   ],
+   "fillers": [
+    "Musicalgesang",
+    "Ein Rückwärtssalto",
+    "Ein Teller Cupcakes"
+   ],
+   "flaws": [
+    "Nicht im Internet",
+    "Aber ich bin gern nachtragend!",
+    "JEDE?!"
+   ],
+   "id": "122857",
+   "subject": "{{BLANK}} entschärft jede angespannte Situation"
+  },
+  {
+   "buffs": [
+    "Das ist zu gruselig",
+    "Tut mir leid",
+    "Das trifft einen doppelt"
+   ],
+   "fillers": [
+    "einen Spiegel kaufen",
+    "durch dunkle Flure gehen",
+    "das Gleiche anziehen"
+   ],
+   "flaws": [
+    "Zwillinge haben dieselben Freiheiten wie alle anderen",
+    "Niemals? Nicht mal an Halloween?",
+    "Das sähe cool aus"
+   ],
+   "id": "122858",
+   "subject": "Zwillinge sollten niemals {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Dafür hat man ihn sich wachsen lassen",
+    "Nur Schnurrbart. Kein Vollbart",
+    "Meiner Erfahrung nach stimmt das"
+   ],
+   "fillers": [
+    "der Papa der Gruppe",
+    "irgendeine Art von Sportler",
+    "im Recht"
+   ],
+   "flaws": [
+    "Kommt auf den Stil an",
+    "Keine Pauschalurteile über Gesichtsbehaarung",
+    "Sehe ich anders"
+   ],
+   "id": "122859",
+   "subject": "Wer einen Schnurrbart trägt, ist immer {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Viel zu warm",
+    "Da braucht man sicherere Kleidung",
+    "Das schreit nach einem Unfall"
+   ],
+   "fillers": [
+    "Rollschuhlaufen",
+    "Duschen",
+    "Zeitung holen"
+   ],
+   "flaws": [
+    "Aber der Luftzug!",
+    "Ich sehe im Bademantel großartig aus!",
+    "Das riskiere ich"
+   ],
+   "id": "122860",
+   "subject": "{{BLANK}} sollte man niemals im Bademantel machen",
+   "x": true
+  },
+  {
+   "buffs": [
+    "Versucht es mal mit Freundlichkeit",
+    "Hauptsache, die Stimmung kühlt ab",
+    "Weniger Weltuntergang beim Scrollen"
+   ],
+   "fillers": [
+    "meinen Lieblingsstar",
+    "Wildschweine",
+    "alle"
+   ],
+   "flaws": [
+    "Kritik ist nötig",
+    "Aber mein Spruch ist so gut",
+    "Memes leben nicht von Nettigkeit"
+   ],
+   "id": "122861",
+   "subject": "Das Internet behandelt {{BLANK}} viel zu gemein"
+  },
+  {
+   "buffs": [
+    "Das rundet den Look ab",
+    "Passt zur Persönlichkeit",
+    "Ein guter Gesprächseinstieg"
+   ],
+   "fillers": [
+    "ein Papagei",
+    "ein Gehstock",
+    "ein verschmitztes Grinsen"
+   ],
+   "flaws": [
+    "Das schleppt man dann mit sich rum",
+    "Menschen brauchen keine Requisiten",
+    "Lass dich nicht von anderen einkleiden"
+   ],
+   "id": "122862",
+   "subject": "Mein Modetipp für {{PLAYER}}: Zum Outfit fehlt noch {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Zumindest in dieser Runde",
+    "Und bei den meisten Spielen",
+    "Meine Stimme ist sicher"
+   ],
+   "fillers": [
+    "Körpergröße",
+    "Kraft",
+    "Scharfsinn"
+   ],
+   "flaws": [
+    "Auf keinen Fall",
+    "Weniger, als es scheint",
+    "Das sollten wir im Wettkampf klären"
+   ],
+   "id": "122863",
+   "subject": "In Sachen {{BLANK}} schlägt {{PLAYER}} hier alle"
+  },
+  {
+   "buffs": [
+    "Dann hat man Zeit",
+    "Weg mit den Klischees",
+    "Sollte im Seniorenheim gefördert werden"
+   ],
+   "fillers": [
+    "sich tätowieren zu lassen",
+    "sich ein Haustier zuzulegen",
+    "Gitarre zu lernen"
+   ],
+   "flaws": [
+    "Ich gehe nie in Rente",
+    "Ich habe andere Pläne",
+    "Perfekt ist was anderes"
+   ],
+   "id": "122864",
+   "subject": "Der Ruhestand ist die perfekte Zeit, um {{BLANK}}"
+  },
+  {
+   "buffs": [
+    "Ein absolutes Ausnahmetalent",
+    "Ich vertraue dem Urteil",
+    "Zumindest in dieser Runde"
+   ],
+   "fillers": [
+    "Restaurants",
+    "Filmtipps",
+    "Quizfragen"
+   ],
+   "flaws": [
+    "Mir fällt sofort ein Gegenbeispiel ein",
+    "Alles nur Hype",
+    "Niemand ist perfekt"
+   ],
+   "id": "122865",
+   "subject": "Wenn es um {{BLANK}} geht, lag {{PLAYER}} noch nie falsch"
   }
  ]
 }

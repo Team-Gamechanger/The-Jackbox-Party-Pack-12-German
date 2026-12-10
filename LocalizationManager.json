@@ -90,7 +90,10 @@
       "AUDIO_MIX_MONO": "Mono",
       "AUDIO_MIX_DESCRIPTION": "Über die Audiomix-Einstellung kannst du die Tonausgabe umschalten.",
       "TO_START": "ZUM STARTEN",
-      "TO_CANCEL": "ZUM ABBRECHEN"
+      "TO_CANCEL": "ZUM ABBRECHEN",
+      "PAUSE_SELECT": "Auswählen",
+      "DISCONNECTED_MENU_BACK_TO_START": "Zurück zum Start",
+      "PAUSE_CLOSE": "Schließen"
     },
     "de": {
       "en": "English",
@@ -175,7 +178,9 @@
       "AUDIO_MIX_SURROUND": "Surround",
       "AUDIO_MIX_STEREO": "Stereo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "Über die Audiomix-Einstellung kannst du die Tonausgabe umschalten."
+      "AUDIO_MIX_DESCRIPTION": "Über die Audiomix-Einstellung kannst du die Tonausgabe umschalten.",
+      "PAUSE_SELECT": "Auswählen",
+      "PAUSE_CLOSE": "Schließen"
     },
     "es": {
       "en": "English",
@@ -260,7 +265,9 @@
       "AUDIO_MIX_SURROUND": "Envolvente",
       "AUDIO_MIX_STEREO": "Estéreo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "Los ajustes de la mezcla de sonido permiten procesar la señal del audio a estéreo o mono."
+      "AUDIO_MIX_DESCRIPTION": "Los ajustes de la mezcla de sonido permiten procesar la señal del audio a estéreo o mono.",
+      "PAUSE_SELECT": "Seleccionar",
+      "PAUSE_CLOSE": "Cerrar"
     },
     "es-XL": {
       "en": "English",
@@ -345,7 +352,9 @@
       "AUDIO_MIX_SURROUND": "Envolvente",
       "AUDIO_MIX_STEREO": "Estéreo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "La configuración de mezcla de audio le permite reducir el muestreo del audio a estéreo o mono."
+      "AUDIO_MIX_DESCRIPTION": "La configuración de mezcla de audio le permite reducir el muestreo del audio a estéreo o mono.",
+      "PAUSE_SELECT": "Seleccionar",
+      "PAUSE_CLOSE": "Cerrar"
     },
     "it": {
       "en": "English",
@@ -430,7 +439,9 @@
       "AUDIO_MIX_SURROUND": "Surround",
       "AUDIO_MIX_STEREO": "Stereo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "L'impostazione Mix audio ti permette di impostare l'audio su stereo o mono."
+      "AUDIO_MIX_DESCRIPTION": "L'impostazione Mix audio ti permette di impostare l'audio su stereo o mono.",
+      "PAUSE_SELECT": "Seleziona",
+      "PAUSE_CLOSE": "Chiudi"
     },
     "fr": {
       "en": "English",
@@ -515,7 +526,9 @@
       "AUDIO_MIX_SURROUND": "Surround",
       "AUDIO_MIX_STEREO": "Stéréo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "Le paramètre de mixage audio permet de choisir entre l’audio au format surround, stéréo ou mono."
+      "AUDIO_MIX_DESCRIPTION": "Le paramètre de mixage audio permet de choisir entre l’audio au format surround, stéréo ou mono.",
+      "PAUSE_SELECT": "Sélectionner",
+      "PAUSE_CLOSE": "Fermer"
     },
     "pt-BR": {
       "en": "English",
@@ -600,7 +613,9 @@
       "AUDIO_MIX_SURROUND": "Surround",
       "AUDIO_MIX_STEREO": "Estéreo",
       "AUDIO_MIX_MONO": "Mono",
-      "AUDIO_MIX_DESCRIPTION": "As configurações do mix de áudio permitem que você reduza a qualidade do áudio para estéreo ou mono."
+      "AUDIO_MIX_DESCRIPTION": "As configurações do mix de áudio permitem que você reduza a qualidade do áudio para estéreo ou mono.",
+      "PAUSE_SELECT": "Selecionar",
+      "PAUSE_CLOSE": "Fechar"
     },
     "priority": 3,
     "id": "115709"

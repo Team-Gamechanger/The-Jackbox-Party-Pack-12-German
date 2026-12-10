@@ -140,7 +140,10 @@
       "CREDIT_LYRICS_36": "HYPERFACE!",
       "CREDIT_LYRICS_37": "HYPERFACE!",
       "CREDIT_LYRICS_38": "HYPERFACE!",
-      "CREDIT_LYRICS_39": "HYPERFACE!"
+      "CREDIT_LYRICS_39": "HYPERFACE!",
+      "ERROR_IMAGE_WAITING_CONTROLLER": "[error] MINDESTENS EIN BILD KONNTE NICHT GESENDET WERDEN [/error]",
+      "ERROR_IMAGE_MODERATED": "Bild von der Moderation entfernt",
+      "ERROR_IMAGE_FAILED": "Bild konnte nicht gesendet werden"
     },
     "fr": {
       "INTERNET_CONNECTED": "On vient de trouver Internet.",

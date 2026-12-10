@@ -1175,7 +1175,7 @@
    "starterContent": false
   },
   {
-   "category": "CAPTION",
+   "category": "CASTING-CALL",
    "id": "117415",
    "position": "THIRD",
    "prompts": [
@@ -3379,7 +3379,8 @@
     "Dein Gesicht, wenn du versehentlich einen Minion überfährst"
    ],
    "selfieDirection": "",
-   "starterContent": false
+   "starterContent": false,
+   "x": true
   },
   {
    "category": "CASTING-CALL",
@@ -4001,6 +4002,850 @@
    "position": "SECOND",
    "prompts": [
     "Dein Gesicht, wenn du hörst, dass {{PLAYER}} es jetzt „mit Stand-up-Comedy versucht“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115901",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du ein Zischen aus deinem Rettungsboot hörst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115902",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du nach 20 Jahren auf einer einsamen Insel endlich gerettet wirst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "115905",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du im Fitnessstudio ausschließlich dein Kinn trainierst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115927",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Autoalarmanlage draußen in die dritte Stunde geht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115931",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht als gestresste Mama, die einfach mal ihre Ruhe braucht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "115969",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn sich jemand beim Singen der Nationalhymne ordentlich im Ton vergreift"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "countrySpecific": true,
+   "id": "116019",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn der Bundeskanzler an dir vorbeiläuft"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116055",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht bei deinem allerersten Zahnarzttermin"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116058",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn das Auto vor dir einfach nicht blinkt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116059",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn es doch ein bisschen zu viel Botox war"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116123",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn sich eure Blicke in der Umkleide des Fitnessstudios treffen"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116163",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dir während einer Schweigeminute deine Metalltrinkflasche runterfällt"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116167",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dein Rettungsboot auf einen riesigen Wasserfall zusteuert"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116171",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dein Auto gerade abgeschleppt wird"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116172",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dich beim Schwimmen im Meer etwas Seetang am Bein streift"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116176",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn der Zahnarzt sagt: „Noch weiter auf!“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116177",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht am Türspion, wenn es völlig unerwartet klopft"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116179",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du beim Poker zwei Asse auf die Hand bekommst"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116256",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Person hinter dem Bibliothekstresen die Brille abnimmt und das Haar schüttelt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116257",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Rückenflosse eines Weißen Hais aus dem Wasser ragt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116262",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht auf dem Wahlplakat, das uns allen eine bessere Zukunft verspricht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116266",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn ein alter Schulfreund dich für sein Kryptogeschäft gewinnen will"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116689",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht als Fußballstar, den der Gegner ganz leicht berührt hat"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "116692",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Personalabteilung deinen Vorschlag für einen Käsefondue-Freitag ablehnt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "116878",
+   "position": "THIRD",
+   "prompts": [
+    "Als Gesetzloser, der den Wilden Westen terrorisiert"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117419",
+   "position": "THIRD",
+   "prompts": [
+    "Als grobschlächtiger Handlanger"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117434",
+   "position": "THIRD",
+   "prompts": [
+    "Als Siegerkürbis beim Kürbisschnitzwettbewerb"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117436",
+   "position": "THIRD",
+   "prompts": [
+    "Als furchtbar schiefgegangenes Experiment"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "117445",
+   "position": "THIRD",
+   "prompts": [
+    "Als Parkwächter, der seinen Job sehr ernst nimmt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "117517",
+   "position": "THIRD",
+   "prompts": [
+    "Als leidgeprüfter Bauer nach der dritten Missernte in Folge"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117521",
+   "position": "THIRD",
+   "prompts": [
+    "Als hilfsbereites Waldtier"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117528",
+   "position": "THIRD",
+   "prompts": [
+    "Als „König aller Millionäre“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117642",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dir live im Fernsehen das Gebiss rausfällt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117747",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du in dein „veganes“ Sandwich beißt und da normale MAYO drauf ist"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117748",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dich jemand mit voller Wucht in deine Geburtstagstorte drückt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117756",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du deine Lehrerin „Mama“ nennst"
+   ],
+   "selfieDirection": "",
+   "x": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117781",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Schlange vorm Dixi-Klo einmal um den Block geht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "117878",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dein Chef dich heute schon zum fünften Mal „Fußvolk“ nennt"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117969",
+   "position": "THIRD",
+   "prompts": [
+    "Als Mutant, der in der Kanalisation aufgewachsen ist"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "117971",
+   "position": "THIRD",
+   "prompts": [
+    "Als furchtloser Raumschiffkapitän"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "118250",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn beim entspannten Jazzkonzert plötzlich ein Moshpit entsteht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "118258",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn jemand einen unanständigen Witz über deine holde Maid macht"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118326",
+   "position": "THIRD",
+   "prompts": [
+    "Als neuer Bösewicht in einer zweitklassigen Comicverfilmung"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "118457",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn der Händedruck schon viel zu lange dauert"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118473",
+   "position": "THIRD",
+   "prompts": [
+    "Als Anführer einer Motorradgang"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "118476",
+   "position": "THIRD",
+   "prompts": [
+    "Als riesige Ballonfigur bei einem Festumzug"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118477",
+   "position": "THIRD",
+   "prompts": [
+    "Als rebellischer Teenager, der mit den anderen Außenseitern nachsitzen muss"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118501",
+   "position": "THIRD",
+   "prompts": [
+    "Als niedliches Alien, das nach Hause möchte"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "118507",
+   "position": "THIRD",
+   "prompts": [
+    "Als Sheriff direkt nach dem Duell um zwölf Uhr mittags"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118511",
+   "position": "THIRD",
+   "prompts": [
+    "Als Haute-Couture-Model auf dem Laufsteg"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118561",
+   "position": "THIRD",
+   "prompts": [
+    "Als Killer in einem Horrorfilm"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118568",
+   "position": "THIRD",
+   "prompts": [
+    "Als Moderator einer Late-Night-Show"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118573",
+   "position": "THIRD",
+   "prompts": [
+    "Als teuflisch schlauer Serienmörder"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118575",
+   "position": "THIRD",
+   "prompts": [
+    "Als die neue Schlumpfine"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "118582",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dir klar wird, dass du mitten in einer Midlife-Crisis steckst"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118589",
+   "position": "THIRD",
+   "prompts": [
+    "Als umwerfend glamouröse Dragqueen"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "118590",
+   "position": "THIRD",
+   "prompts": [
+    "Als heißester Rentner auf ganz Mallorca"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CAPTION",
+   "id": "118636",
+   "position": "SECOND",
+   "prompts": [
+    "Das Gesicht von jemandem, der sagt: „Ich muss wirklich [i]GANZ DRINGEND[/i] aufs Töpfchen!“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119068",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn die Narkose langsam wirkt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119090",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn dein Schatz die Geschichte erzählt, die du schon 200-mal gehört hast"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119095",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du ein Eichhörnchen siehst und zu heftig an deiner eigenen Leine ziehst"
+   ],
+   "selfieDirection": "",
+   "x": false
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119124",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du einen Haufen Feuerwerkskörper siehst und ein Streichholz in der Hand hast"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119125",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du dich für einen besseren Menschen hältst, weil du keinen Fernseher besitzt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119127",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du nicht mehr weißt, wo deine Schlüssel sind"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119164",
+   "position": "THIRD",
+   "prompts": [
+    "Als Meereswesen in einem Unterwasser-Zeichentrickfilm"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119193",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn jemand die Frisur anspricht, über die wir alle kein Wort verlieren sollten"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "119210",
+   "position": "THIRD",
+   "prompts": [
+    "Als fanatischer Prediger mit irrem Blick"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "countrySpecific": true,
+   "id": "119211",
+   "position": "THIRD",
+   "prompts": [
+    "Als verschlossener Dorfbewohner, der von keinem Mord nichts weiß"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119213",
+   "position": "THIRD",
+   "prompts": [
+    "Als Schwein, das Verbrecher jagt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119239",
+   "position": "THIRD",
+   "prompts": [
+    "Als jemand aus einer anderen Dimension, die nur ein kleines bisschen anders ist als unsere"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119240",
+   "position": "THIRD",
+   "prompts": [
+    "Als grausamer, vom Krieg abgehärteter General"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119241",
+   "position": "THIRD",
+   "prompts": [
+    "Als schelmischer Opa, der den Enkeln nur Unsinn beibringt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119270",
+   "position": "THIRD",
+   "prompts": [
+    "Als mundloses Alien vom Planeten Tentacula"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119622",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du auf mikroskopische Größe geschrumpft wurdest, um Krankheiten im Körper zu bekämpfen"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119624",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, nachdem du einen ganzen Truthahn auf einmal verschlungen hast"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119625",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, nachdem du gegen einen Felsen mit aufgemaltem Tunnel gerannt bist"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119628",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn die verschluckte Nacktschnecke wieder rauswill"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "119712",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du merkst, dass die Person, die zum Aufzug rennt, es nicht mehr schaffen wird"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "countrySpecific": true,
+   "id": "119740",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du das Vereinsmaskottchen spielst und es unter der Maske 40 Grad hat"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CAPTION",
+   "id": "119782",
+   "position": "SECOND",
+   "prompts": [
+    "Das Gesicht von jemandem, der sagt: „Hereinspaziert, meine Damen und Herren, zur größten Show der Welt!“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CAPTION",
+   "id": "119783",
+   "position": "SECOND",
+   "prompts": [
+    "Das Gesicht von jemandem, der sagt: „Es wirkt, Doktor! Die Behandlung schlägt an!“"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "PLAYER",
+   "id": "119788",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn {{PLAYER}} dir einen Löffel vom eigenen Abendessen in den Mund schiebt"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "CASTING-CALL",
+   "id": "119944",
+   "position": "THIRD",
+   "prompts": [
+    "Als Donnergott"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119945",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du endlich siehst, wie die Meermänner von Atlantis aufs Klo gehen"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119949",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du jemanden Heißes siehst und nur noch „HOMINA HOMINA! AWOOGA! HUIUIUI!“ rauskriegst"
+   ],
+   "selfieDirection": "",
+   "x": true
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "119953",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du dem verführerischen Duft eines leckeren Kuchens hinterherschwebst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "TRANSFORMATIVE",
+   "id": "122841",
+   "position": "SECOND",
+   "prompts": [
+    "Dein Gesicht, wenn du ein Rotkehlchenei im Mund warm hältst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122866",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du die Aufmerksamkeit der Flugbegleitung auf dich lenken willst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122867",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du die lärmenden Kinder in deiner Bibliothek mit „Psssst!“ ermahnst"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122868",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du den Kellner anlügst, dass das Essen gut war"
+   ],
+   "selfieDirection": ""
+  },
+  {
+   "category": "EMOTIVE",
+   "id": "122869",
+   "position": "FIRST",
+   "prompts": [
+    "Dein Gesicht, wenn du merkst, dass der furchtbare Schweißgeruch von dir selbst kommt"
    ],
    "selfieDirection": ""
   }

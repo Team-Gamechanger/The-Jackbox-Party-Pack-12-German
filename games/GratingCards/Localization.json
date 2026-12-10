@@ -309,7 +309,26 @@
         "NICHT GENE",
         "GEEEEENE"
       ],
-      "NUMBER_IN_AUDIENCE": "%s im Publikum"
+      "NUMBER_IN_AUDIENCE": "%s im Publikum",
+      "PROMPT_CATEGORY_FAIRY_TALES": "Märchen",
+      "PROMPT_CATEGORY_DINNER_PARTY": "Zum Abendessen eingeladen",
+      "PROMPT_CATEGORY_THE_WILD_WEST": "Der Wilde Westen",
+      "PROMPT_CATEGORY_I'M_TRAPPED_IN_THIS_CARD!": "ICH STECKE IN DIESER KARTE FEST!",
+      "PROMPT_CATEGORY_MAGIC": "Magie",
+      "PROMPT_CATEGORY_YOUR_FORTUNE": "Deine Zukunft",
+      "PROMPT_CATEGORY_LAST_WILL_&_TESTAMENT": "Mein letzter Wille",
+      "PROMPT_CATEGORY_BOOM_ROASTED": "Voll erwischt!",
+      "PROMPT_CATEGORY_JOIN_OUR_CULT": "Komm in unsere Sekte",
+      "PROMPT_CATEGORY_SUMMER": "Sommer",
+      "PROMPT_CATEGORY_SHOWBIZ": "Showbusiness",
+      "PROMPT_CATEGORY_THE_CIRCUS": "Zirkus",
+      "PROMPT_CATEGORY_PIRATES": "Piraten",
+      "PROMPT_CATEGORY_ANCIENT_EGYPT": "Altes Ägypten",
+      "PROMPT_CATEGORY_THE_DEVIL": "Der Teufel",
+      "PROMPT_CATEGORY_HORSE_NEWS": "Pferdenachrichten",
+      "PROMPT_CATEGORY_CONTEST_WINNER": "Wettbewerbsgewinner",
+      "PROMPT_CATEGORY_ANIMAL_COSTUMES": "Tierkostüme",
+      "PROMPT_CATEGORY_CRIME": "Verbrechen"
     },
     "fr": {
       "INTERNET_CONNECTED": "On vient de trouver Internet.",

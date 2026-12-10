@@ -120,13 +120,6 @@
    "id": "115935"
   },
   {
-   "altText": "Zeichnung eines lächelnden Geschäftsmanns, der vor kindlicher Begeisterung die Hände zusammenpresst.",
-   "category": "WILDCARD-ART",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "115936"
-  },
-  {
    "altText": "Foto eines blonden Mannes mit einem leicht albernen, überraschten Gesichtsausdruck.",
    "category": "PHOTO-HUMAN",
    "expression": "EXPRESSIVE",
@@ -1330,20 +1323,6 @@
    "expression": "NONE",
    "gender": "NONE",
    "id": "120300"
-  },
-  {
-   "altText": "Nahaufnahme einer orange getigerten Katze mit langen weißen Schnurrhaaren und weit herausgestreckter rosa Zunge.",
-   "category": "WILDCARD-ANIMAL",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "120301"
-  },
-  {
-   "altText": "Foto eines schwarz-weißen Kätzchens mit rosa Nase und rosa Maul, langen weißen Schnurrhaaren und überraschtem Blick.",
-   "category": "WILDCARD-ANIMAL",
-   "expression": "NONE",
-   "gender": "NONE",
-   "id": "120302"
   },
   {
    "altText": "Foto einer jungen Frau mit langem braunem Haar in einem weiß-rosa Pullover, die mit weit aufgerissenen Augen überrascht nach oben blickt.",
